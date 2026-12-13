@@ -38,7 +38,7 @@ cd tww-value-calculator-bot=
 pip install -r requirements.txt
 
 3. **Create a .env file in the root directory:**
-Create a .env file in the root directory (do not commit .env to Git):
+Create a .env file in the root directory (do not commit your .env to Git or discord / other platforms ):
 DISCORD_TOKEN=your_discord_bot_token_here
 
 4. **Run the bot:**
