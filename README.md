@@ -33,16 +33,13 @@ kamikadze-values-bot/
 1. **Clone the repository:**
 git clone [https://github.com/Erland-la/tww-value-calculator-bot.git](https://github.com/Erland-la/tww-value-calculator-bot.git)
 
-3. **Install dependencies:**
-
+2. **Install dependencies:**
 cd tww-value-calculator-bot=
 pip install -r requirements.txt
 
 3. **Create a .env file in the root directory:**
-   
 Create a .env file in the root directory (do not commit .env to Git):
 DISCORD_TOKEN=your_discord_bot_token_here
 
 4. **Run the bot:**
-5. 
 python main.py
