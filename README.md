@@ -24,3 +24,25 @@ kamikadze-values-bot/
 ├── main.py           # Bot logic, item database, and serial calculator
 ├── requirements.txt  # Python dependencies
 └── README.md         # Documentation
+
+
+```
+
+## Setup & Installation
+
+1. **Clone the repository:**
+git clone [https://github.com/Erland-la/tww-value-calculator-bot.git](https://github.com/Erland-la/tww-value-calculator-bot.git)
+
+3. **Install dependencies:**
+
+cd tww-value-calculator-bot=
+pip install -r requirements.txt
+
+3. **Create a .env file in the root directory:**
+   
+Create a .env file in the root directory (do not commit .env to Git):
+DISCORD_TOKEN=your_discord_bot_token_here
+
+4. **Run the bot:**
+5. 
+python main.py
